@@ -15,11 +15,11 @@ Compatible with: "TRecNet_ttbb_v5"
 <img src="https://github.com/jlchisholm/TRecNet/blob/main/diagrams/bbClassifier_v1/bbClassifier_v1.png" width=35% height=35%>
 
 # TRecNet Models
-### TRecNet_v1
+### TRecNet_tt_v1
 
 Compatible with: "JetClassifier_v1"
 
-<img src="https://github.com/jlchisholm/TRecNet/blob/main/diagrams/TRecNet_v1/TRecNet_v1.png" width=50% height=50%>
+<img src="https://github.com/jlchisholm/TRecNet/blob/main/diagrams/TRecNet_tt_v1/TRecNet_tt_v1.png" width=50% height=50%>
 
 # TRecNet for ttbb Models
 ### TRecNet_ttbb_v1
@@ -45,4 +45,10 @@ Compatible with: "JetClassifier_v1"
 Compatible with: "JetClassifier_v1"
 
 <img src="https://github.com/jlchisholm/TRecNet/blob/main/diagrams/TRecNet_ttbb_v4/TRecNet_ttbb_v4.png" width=55% height=55%>
+
+### TRecNet_ttbb_v5
+
+Compatible with: "JetClassifier_v1", "bbClassifier_v1"
+
+_Image coming soon_
 
