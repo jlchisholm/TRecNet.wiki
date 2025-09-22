@@ -19,36 +19,36 @@ Compatible with: "TRecNet_ttbb_v5"
 
 Compatible with: "JetClassifier_v1"
 
-<img src="https://github.com/jlchisholm/TRecNet/blob/main/diagrams/TRecNet_tt_v1/TRecNet_tt_v1.png" width=50% height=50%>
+<img src="https://github.com/jlchisholm/TRecNet/blob/main/diagrams/TRecNet_tt_v1/TRecNet_tt_v1.png" width=60% height=60%>
 
 # TRecNet for ttbb Models
 ### TRecNet_ttbb_v1
 
 Compatible with: "JetClassifier_v1"
 
-<img src="https://github.com/jlchisholm/TRecNet/blob/main/diagrams/TRecNet_ttbb_v1/TRecNet_ttbb_v1.png" width=55% height=55%>
+<img src="https://github.com/jlchisholm/TRecNet/blob/main/diagrams/TRecNet_ttbb_v1/TRecNet_ttbb_v1.png" width=65% height=65%>
 
 ### TRecNet_ttbb_v2
 
 Compatible with: "JetClassifier_v1"
 
-<img src="https://github.com/jlchisholm/TRecNet/blob/main/diagrams/TRecNet_ttbb_v2/TRecNet_ttbb_v2.png" width=55% height=55%>
+<img src="https://github.com/jlchisholm/TRecNet/blob/main/diagrams/TRecNet_ttbb_v2/TRecNet_ttbb_v2.png" width=65% height=65%>
 
 ### TRecNet_ttbb_v3
 
 Compatible with: "JetClassifier_v1"
 
-<img src="https://github.com/jlchisholm/TRecNet/blob/main/diagrams/TRecNet_ttbb_v3/TRecNet_ttbb_v3.png" width=55% height=55%>
+<img src="https://github.com/jlchisholm/TRecNet/blob/main/diagrams/TRecNet_ttbb_v3/TRecNet_ttbb_v3.png" width=65% height=65%>
 
 ### TRecNet_ttbb_v4
 
 Compatible with: "JetClassifier_v1"
 
-<img src="https://github.com/jlchisholm/TRecNet/blob/main/diagrams/TRecNet_ttbb_v4/TRecNet_ttbb_v4.png" width=55% height=55%>
+<img src="https://github.com/jlchisholm/TRecNet/blob/main/diagrams/TRecNet_ttbb_v4/TRecNet_ttbb_v4.png" width=65% height=65%>
 
 ### TRecNet_ttbb_v5
 
 Compatible with: "JetClassifier_v1", "bbClassifier_v1"
 
-_Image coming soon_
+<img src="https://github.com/jlchisholm/TRecNet/blob/main/diagrams/TRecNet_ttbb_v5/TRecNet_ttbb_v5.png" width=70% height=70%>
 
