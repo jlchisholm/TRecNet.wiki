@@ -1,5 +1,7 @@
 This page contains diagrams for each of the model architectures, as well as which classifiers are compatible with which TRecNet models. However, note that none of the TRecNet models _needs_ a pre-trained classifier. The images and latex code can be found in the `diagrams/` directory.
 
+Note that these diagrams only show the architecture of the nodes. Each architecture can be trained with different hyperparameters and some variations on the observables (e.g. number of input jets, whether to include $t\bar{t}$ system observables, and whether to sort extra b-jets based on charge or momentum) and can thus models with the same architecture can still give very different results.
+
 # Jet Classifiers
 ### JetClassifier_v1
 
