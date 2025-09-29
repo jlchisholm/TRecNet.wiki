@@ -20,7 +20,7 @@
 This block is used for creating and training new models.
 
 * **"add_ttbar":** Whether or not to add $t\bar{t}$ system observables to the output.
-* **"extra_b_mode":** How to classify the extra b-jets when training a ttbb model (use either "bbar" to classify based on charge, or "b1b2" to classify based on momentum).
+* **"b_mode":** How to classify the truth b quarks (from ttbar decay) when training a ttbb model (use either "bbar" to classify based on charge, or "b1b2" to classify based on momentum).
 * **"pretrained_jet_classifier":** File path and name of the trained jet classifier model (if needed).
 * **"pretrained_bb_classifier":** File path and name of the trained extra b-jet classifier model (if needed).
 
