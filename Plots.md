@@ -1,0 +1,1 @@
+TRecNet offers plotting software for comparing true and reconstructed values for all your different models, as well as likelihood-based algorithms.
