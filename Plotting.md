@@ -60,7 +60,7 @@ A `TruthReco` plot is a distribution of the true values (in black) and the recon
 
 ## Confusion Matrix (`CM`)
 
-A `CM` plot is a binned matrix with true values on the y-axis and reconstructed values on the x-axis, for a particular variable for a single dataset. It is normalized such that each row sums to 100%, and each bin is labelled with the percentage of events in it (with respect to the row). 
+A `CM` plot is a binned matrix with true values on the y-axis and reconstructed values on the x-axis, for a particular variable for a single dataset. It is normalized such that each row sums to 100%, and each bin is labelled with the percentage of events in it (with respect to the row). For this plot type, edges are folded in (any events outside of your bin range are brought into the two outer most bins), and the axis tick labels display this information appropriately.
 
 ### CM Config
 
@@ -110,7 +110,7 @@ A `ResVsVar` plot has data points of the standard deviation of the resolution/re
 
 ## Systematics Histogram (`Sys`)
 
-A `Sys` plot is a histogram of the fractional uncertainty band for a particular variable for any number of datasets. In each bin, we calculate the fractional uncertainty for up or down systematics as (number of up or down systematic events - number of nominal reconstructed events) / number of nominal events. Then, in each bin, the maximum fractional uncertainty is determined as the maximum of the two fractional uncertainties for that bin (or zero if both are negative) and the minimum fractional uncertainty is determined as the minimum of the two fractional uncertainties for that bin (or zero if both are positive). The dotted black line at zero represents the nominal reconstruction.
+A `Sys` plot is a histogram of the fractional uncertainty band for a particular variable for any number of datasets. In each bin, we calculate the fractional uncertainty for up or down systematics as (number of up or down systematic events - number of nominal reconstructed events) / number of nominal events. Then, in each bin, the maximum fractional uncertainty is determined as the maximum of the two fractional uncertainties for that bin (or zero if both are negative) and the minimum fractional uncertainty is determined as the minimum of the two fractional uncertainties for that bin (or zero if both are positive). The dotted black line at zero represents the nominal reconstruction. For this plot type, edges are folded in (any events outside of your bin range are brought into the two outer most bins), and the axis tick labels display this information appropriately.
 
 _**NOTE: The `Sys` plots are still under inspection, due to confusing behaviour. Use with caution.**_
 
