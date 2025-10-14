@@ -94,7 +94,7 @@ A `Res` plot is a distribution of the resolution or residuals for a particular v
 
 ## Resolution/Residuals vs. Variable (`ResVsVar`)
 
-A `ResVsVar` plot has data points of the standard deviation of the resolution/residual of a particular variable as a function of another observable (for the same particle type). These data points are plotted for as many datasets as desired. Resolution is defined as (reco-truth)/truth, while residuals are defined as reco-truth. Note that resolution is the default, but residuals are used for any variable that crosses zero, so as to avoid division errors (this is specified per observable in `source/plotting/ParticleObservables.py`). For this plot type, edges are folded in (any events outside of your bin range are brought into the two outer most bins), and the axis tick labels display this information appropriately.
+A `ResVsVar` plot has data points of the standard deviation of the resolution/residual of a particular variable as a function of another observable (for the same particle type). These data points are plotted for as many datasets as desired. Resolution is defined as (reco-truth)/truth, while residuals are defined as reco-truth. Note that resolution is the default, but residuals are used for any variable that crosses zero, so as to avoid division errors (this is specified per observable in `source/plotting/ParticleObservables.py`).
 
 
 ### ResVsVar Config
@@ -113,7 +113,7 @@ A `ResVsVar` plot has data points of the standard deviation of the resolution/re
 
 ## Systematics Histogram (`Sys`)
 
-A `Sys` plot is a histogram of the fractional uncertainty band for a particular variable for any number of datasets. In each bin, we calculate the fractional uncertainty for up or down systematics as (number of up or down systematic events - number of nominal reconstructed events) / number of nominal events. Then, in each bin, the maximum fractional uncertainty is determined as the maximum of the two fractional uncertainties for that bin (or zero if both are negative) and the minimum fractional uncertainty is determined as the minimum of the two fractional uncertainties for that bin (or zero if both are positive). The dotted black line at zero represents the nominal reconstruction. For this plot type, edges are folded in (any events outside of your bin range are brought into the two outer most bins), and the axis tick labels display this information appropriately.
+A `Sys` plot is a histogram of the fractional uncertainty band for a particular variable for any number of datasets. In each bin, we calculate the fractional uncertainty for up or down systematics as (number of up or down systematic events - number of nominal reconstructed events) / number of nominal events. Then, in each bin, the maximum fractional uncertainty is determined as the maximum of the two fractional uncertainties for that bin (or zero if both are negative) and the minimum fractional uncertainty is determined as the minimum of the two fractional uncertainties for that bin (or zero if both are positive). The dotted black line at zero represents the nominal reconstruction.
 
 _**NOTE: The `Sys` plots are still under inspection, due to confusing behaviour. Use with caution.**_
 
