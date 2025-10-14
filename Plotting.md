@@ -92,4 +92,20 @@ A `Res` plot is a distribution of the resolution or residuals for a particular v
 
 ## Resolution/Residuals vs. Variable (`ResVsVar`)
 
+A `ResVsVar` plot has data points of the standard deviation of the resolution/residual of a particular variable as a function of another observable (for the same particle type). These data points are plotted for as many datasets as desired. Resolution is defined as (reco-truth)/truth, while residuals are defined as reco-truth. Note that resolution is the default, but residuals are used for any variable that crosses zero, so as to avoid division errors (this is specified per observable in `source/plotting/ParticleObservables.py`).
+
+
+### ResVsVar Config
+
+* **"reco_models_to_plot":** List of reconstruction models to include (as named in your dataset config).
+* **"even_stats_binning":** Whether or not to have approximately the same number of events in each bin.
+* **"variables":** Dictionary of variables you would like to make plots for. Add one entry for each particle.
+> * **<particle_name>:** Dictionary of plots you'd like to make, for this particle. Add one entry for each plot.
+> > * **"y_var":** Name of the observable for which the resolution or residual will be calculated.
+> > * **"x_var":** Name of the observable for which the resolution or residual will be a function of.
+> > * **"custom_bins":** Specifications for x-axis bins, in the following format: `[<min>,<max>,<bin_width>]`. Used when `even_stats_binning=false`.
+> > * **"n_even_stats_bins":** Number of x-axis bins to use. Used when `even_stats_binning=true`.
+
+
+
 ## Systematics Histogram (`Sys`)
