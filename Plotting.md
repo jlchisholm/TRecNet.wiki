@@ -78,6 +78,18 @@ A `CM` plot is a binned matrix with true values on the y-axis and reconstructed 
 
 ## Resolution/Residual Histogram (`Res`)
 
+A `Res` plot is a distribution of the resolution or residuals for a particular variable for a number of datasets. Resolution is defined as (reco-truth)/truth, while residuals are defined as reco-truth. Note that resolution is the default, but residuals are used for any variable that crosses zero, so as to avoid division errors (this is specified per observable in `source/plotting/ParticleObservables.py`).
+
+### Res Config
+
+* **"reco_models_to_plot":** List of reconstruction models to include (as named in your dataset config).
+* **"variables":** Dictionary of variables you would like to make plots for. Add one entry for each particle.
+> * **<particle_name>:** Dictionary of observables you would like to make plots for, for this particle. Add one entry for each observable.
+> > * **<observable_name>:** Name of the observable.
+> > > * **"include_moments":** Whether or not to include the mean and standard deviation in the legend.
+> > > * **"nbins":** Number of bins to use.
+> > > * **"pt_cuts":** List of pt cuts to make (i.e. one plot will be made with each pt cut). You must include at least one "cut". Cuts can either be null (`{}`), make a minimum pt cut (`{"pt_low":<min_pt>}`), make a maximum pt cut (`{"pt_high":<max_pt>}`), or cut to be within a range (`{"pt_low":<min_pt>,"pt_high":<max_pt>}`).
+
 ## Resolution/Residuals vs. Variable (`ResVsVar`)
 
 ## Systematics Histogram (`Sys`)
