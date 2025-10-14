@@ -49,7 +49,7 @@ A `TruthReco` plot is a distribution of the true values (in black) and the recon
 
 ### TruthReco Config
 
-* **"reco_models_to_plot":** List of reconstruction models to include (as named in your dataset config).
+* **"reco_models_to_plot":** List of reconstruction models to make plots for (as named in your dataset config).
 * **"variables":** Dictionary of variables you would like to make plots for. Add one entry for each particle.
 > * **<particle_name>:** Dictionary of observables you would like to make plots for, for this particle. Add one entry for each observable.
 > > * **<observable_name>:** Name of the observable.
@@ -59,6 +59,22 @@ A `TruthReco` plot is a distribution of the true values (in black) and the recon
 
 
 ## Confusion Matrix (`CM`)
+
+A `CM` plot is a binned matrix with true values on the y-axis and reconstructed values on the x-axis, for a particular variable for a single dataset. It is normalized such that each row sums to 100%, and each bin is labelled with the percentage of events in it (with respect to the row). 
+
+### CM Config
+
+* **"reco_models_to_plot":** List of reconstruction models to make plots for (as named in your dataset config).
+* **"even_stats_binning":** Whether or not to have approximately the same number of events in each row.
+* **"variables":** Dictionary of variables you would like to make plots for. Add one entry for each particle.
+> * **<particle_name>:** Dictionary of observables you would like to make plots for, for this particle. Add one entry for each observable.
+> > * **<observable_name>:** Name of the observable.
+> > > * **"custom_bins:"** Used when `even_stats_binning=false`.
+> > > > * **"min":** Minimum value.
+> > > > * **"max":** Maximum value.
+> > > > * **"step":** Width of each bin.
+> > > * **"even_stats_bins:"** Used when `even_stats_binning=true`.
+> > > > * **"nbins":** Number of bins to use.
 
 ## Resolution/Residual Histogram (`Res`)
 
