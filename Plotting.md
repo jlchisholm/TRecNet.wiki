@@ -60,7 +60,7 @@ A `TruthReco` plot is a distribution of the true values (in black) and the recon
 
 ## Confusion Matrix (`CM`)
 
-A `CM` plot is a binned matrix with true values on the y-axis and reconstructed values on the x-axis, for a particular variable for a single dataset. It is normalized such that each row sums to 100%, and each bin is labelled with the percentage of events in it (with respect to the row). For this plot type, edges are folded in (any events outside of your bin range are brought into the two outer most bins), and the axis tick labels display this information appropriately.
+A `CM` plot is a binned matrix with true values on the y-axis and reconstructed values on the x-axis, for a particular variable for a single dataset. It is normalized such that each row sums to 100%, and each bin is labelled with the percentage of events in it (with respect to the row).
 
 ### CM Config
 
@@ -73,8 +73,10 @@ A `CM` plot is a binned matrix with true values on the y-axis and reconstructed 
 > > > > * **"min":** Minimum value.
 > > > > * **"max":** Maximum value.
 > > > > * **"step":** Width of each bin.
+> > > > * **"folded_bins":** Whether to fold in the first and last bins (i.e. any events outside of your bin range are brought into the two outer most bins).
 > > > * **"even_stats_bins:"** Used when `even_stats_binning=true`.
 > > > > * **"nbins":** Number of bins to use.
+> > > > * **"folded_bins":** Whether to fold in the first and last bins (i.e. any events outside of your bin range are brought into the two outer most bins).
 
 ## Resolution/Residual Histogram (`Res`)
 
@@ -105,6 +107,7 @@ A `ResVsVar` plot has data points of the standard deviation of the resolution/re
 > > * **"x_var":** Name of the observable for which the resolution or residual will be a function of.
 > > * **"custom_bins":** Specifications for x-axis bins, in the following format: `[<min>,<max>,<bin_width>]`. Used when `even_stats_binning=false`.
 > > * **"n_even_stats_bins":** Number of x-axis bins to use. Used when `even_stats_binning=true`.
+> > * **"folded_bins":** Whether to fold in the first and last bins (i.e. any events outside of your bin range are brought into the two outer most bins)
 
 
 
@@ -123,5 +126,7 @@ _**NOTE: The `Sys` plots are still under inspection, due to confusing behaviour.
 > > > > * **"min":** Minimum value.
 > > > > * **"max":** Maximum value.
 > > > > * **"step":** Width of each bin.
+> > > > * **"folded_bins":** Whether to fold in the first and last bins (i.e. any events outside of your bin range are brought into the two outer most bins)
 > > > * **"even_stats_bins:"** Used when `even_stats_binning=true`.
 > > > > * **"nbins":** Number of bins to use.
+> > > > * **"folded_bins":** Whether to fold in the first and last bins (i.e. any events outside of your bin range are brought into the two outer most bins)
