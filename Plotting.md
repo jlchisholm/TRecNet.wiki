@@ -1,5 +1,7 @@
 TRecNet offers plotting software for comparing true and reconstructed values for all your different models, as well as likelihood-based algorithms.
 
+Note the terminology here: '(reconstruction) model' refers to a specific method of reconstruction (e.g. KLFitter6, or a specific trained TRecNet model), while 'dataset' refers to a specific set of data (e.g. KLFitter6 with no cuts made to it, or KLFitter6 with a certain cut on the log-likelihood). 
+
 # Plot Config File
 
 The plot config is the main driving force. This is the config that determines what plots to produce, what configurations to use for those plots, and where to save those plots.
@@ -13,13 +15,13 @@ The plot config is the main driving force. This is the config that determines wh
 
 # Dataset Config File
 
-The dataset config file establishes everything about the datasets in use, including what to name things, what data files to use, what colours to use, and if any cuts should be made to the data. Note that datasets can be defined here but left out of plotting later if desired.
+The dataset config file establishes everything about the datasets in use, including what to name things, what data files to use, what colours to use, and if any cuts should be made to the data. Note that datasets can be defined here but left out of plotting later if desired. 
 
-## Test Data Block
+**"Test_Data":**
 
 * **"nom_input":** File path and name of the test data file that was used.
 
-## Models Block
+**"Models":**
 
 * **"<model_name>"**: Name of the reconstruction model. This will be referenced in other config files. Add one of these blocks for each model you want to define.
 > * **"shortname":** Shortened name to be used in plot legends.
@@ -35,7 +37,26 @@ The dataset config file establishes everything about the datasets in use, includ
 > > * **"color_scheme":** [Matplotlib color](https://matplotlib.org/stable/gallery/color/named_colors.html) for the dataset. The Tableau Palette is recommended.
 
 # Plot Descriptions
+
+Each type of plot that can be made is described below, and includes a visual example. The config file formats for each are also described.
+
+Note that the current available particles and observables that can be plotted (so long as they're available in the datasets) are listed in `sources/plotting/ParticleObservables.py`. If you like to plot something else, it will need to first be defined in this file.
+
+
 ## Histogram of True and Reconstructed Values (`TruthReco`)
+
+A `TruthReco` plot is a distribution of the true values (in black) and the reconstructed values (in the dataset color) for a particular variable for a single dataset, with a ratio of the two plotted underneath.
+
+### TruthReco Config
+
+* **"reco_models_to_plot":** List of reconstruction models to include (as named in your dataset config).
+* **"variables":** Dictionary of variables you would like to make plots for. Add one entry for each particle.
+> * **<particle_name>:** Dictionary of observables you would like to make plots for, for this particle. Add one entry for each observable.
+> > * **<observable_name>:** Name of the observable.
+> > > * **"min":** Minimum value.
+> > > * **"max":** Maximum value.
+> > > * **"nbins":** Number of bins to use.
+
 
 ## Confusion Matrix (`CM`)
 
