@@ -109,3 +109,19 @@ A `ResVsVar` plot has data points of the standard deviation of the resolution/re
 
 
 ## Systematics Histogram (`Sys`)
+
+A `Sys` plot is a histogram of the fractional uncertainty band for a particular variable for any number of datasets. In each bin, we calculate the fractional uncertainty for up or down systematics as (number of up or down systematic events - number of nominal reconstructed events) / number of nominal events. Then, in each bin, the maximum fractional uncertainty is determined as the maximum of the two fractional uncertainties for that bin (or zero if both are negative) and the minimum fractional uncertainty is determined as the minimum of the two fractional uncertainties for that bin (or zero if both are positive). The dotted black line at zero represents the nominal reconstruction.
+
+_**NOTE: The `Sys` plots are still under inspection, due to confusing behaviour. Use with caution.**_
+
+* **"reco_models_to_plot":** List of reconstruction models to include (as named in your dataset config).
+* **"even_stats_binning":** Whether or not to have approximately the same number of events in each bin.
+* **"variables":** Dictionary of variables you would like to make plots for. Add one entry for each particle.
+> * **<particle_name>:** Dictionary of observables you would like to make plots for, for this particle. Add one entry for each observable.
+> > * **<observable_name>:** Name of the observable.
+> > > * **"custom_bins:"** Used when `even_stats_binning=false`.
+> > > > * **"min":** Minimum value.
+> > > > * **"max":** Maximum value.
+> > > > * **"step":** Width of each bin.
+> > > * **"even_stats_bins:"** Used when `even_stats_binning=true`.
+> > > > * **"nbins":** Number of bins to use.
