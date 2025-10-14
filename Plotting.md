@@ -92,7 +92,7 @@ A `Res` plot is a distribution of the resolution or residuals for a particular v
 
 ## Resolution/Residuals vs. Variable (`ResVsVar`)
 
-A `ResVsVar` plot has data points of the standard deviation of the resolution/residual of a particular variable as a function of another observable (for the same particle type). These data points are plotted for as many datasets as desired. Resolution is defined as (reco-truth)/truth, while residuals are defined as reco-truth. Note that resolution is the default, but residuals are used for any variable that crosses zero, so as to avoid division errors (this is specified per observable in `source/plotting/ParticleObservables.py`).
+A `ResVsVar` plot has data points of the standard deviation of the resolution/residual of a particular variable as a function of another observable (for the same particle type). These data points are plotted for as many datasets as desired. Resolution is defined as (reco-truth)/truth, while residuals are defined as reco-truth. Note that resolution is the default, but residuals are used for any variable that crosses zero, so as to avoid division errors (this is specified per observable in `source/plotting/ParticleObservables.py`). For this plot type, edges are folded in (any events outside of your bin range are brought into the two outer most bins), and the axis tick labels display this information appropriately.
 
 
 ### ResVsVar Config
