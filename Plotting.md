@@ -1,6 +1,6 @@
 TRecNet offers plotting software for comparing true and reconstructed values for all your different models, as well as likelihood-based algorithms.
 
-Note the terminology here: '(reconstruction) model' refers to a specific method of reconstruction (e.g. KLFitter6, or a specific trained TRecNet model), while 'dataset' refers to a specific set of data (e.g. KLFitter6 with no cuts made to it, or KLFitter6 with a certain cut on the log-likelihood). 
+Note the terminology here: '(reconstruction) model' refers to a specific method of reconstruction (e.g. KLFitter6, or a specific trained TRecNet model), while 'dataset' refers to a specific set of data (e.g. KLFitter6 with no cuts made to it, or KLFitter6 with a certain cut on the log-likelihood). Furthermore, 'observable' refers to generic quantities (e.g. 'pt'), 'particle' refers to the particle of interest (e.g. 'th'), and 'variable' refers to the combination of a particle and observable (e.g. 'th_pt').
 
 # Plot Config File
 
@@ -113,8 +113,8 @@ A `ResVsVar` plot has data points of the standard deviation of the resolution/re
 * **"even_stats_binning":** Whether or not to have approximately the same number of events in each bin.
 * **"variables":** Dictionary of variables you would like to make plots for. Add one entry for each particle.
 > * **<particle_name>:** Dictionary of plots you'd like to make, for this particle. Add one entry for each plot.
-> > * **"y_var":** Name of the observable for which the resolution or residual will be calculated.
-> > * **"x_var":** Name of the observable for which the resolution or residual will be a function of.
+> > * **"y_obs":** Name of the observable for which the resolution or residual will be calculated.
+> > * **"x_obs":** Name of the observable for which the resolution or residual will be a function of.
 > > * **"custom_bins":** Specifications for x-axis bins, in the following format: `[<min>,<max>,<bin_width>]`. Used when `even_stats_binning=false`.
 > > * **"n_even_stats_bins":** Number of x-axis bins to use. Used when `even_stats_binning=true`.
 > > * **"folded_bins":** Whether to fold in the first and last bins (i.e. any events outside of your bin range are brought into the two outer most bins)
