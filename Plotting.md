@@ -42,6 +42,16 @@ Each type of plot that can be made is described below, and includes a visual exa
 
 Note that the current available particles and observables that can be plotted (so long as they're available in the datasets) are listed in `sources/plotting/ParticleObservables.py`. If you like to plot something else, it will need to first be defined in this file.
 
+## Plot of Training and Validation Metrics (`TrainValLoss`)
+
+A `TrainValLoss` plot shows the loss metric for training (solid line) and validation (dashed line) as a function of epochs for any number of TRecNet models. If extra metrics were saved during training, plots of these can also be made using this plot type.
+
+### TrainValLoss Config
+
+* **"TRecNet_models_to_plot":** List of TRecNet models to make plots for (as named in your dataset config).
+* **"loss_metric":** Name of metric that was used to measure loss during training (e.g. `'mae'`).
+* **"extra_metrics":** List of any other metrics that were monitored during training (e.g. `['mse']`).
+
 
 ## Histogram of True and Reconstructed Values (`TruthReco`)
 
