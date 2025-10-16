@@ -1,4 +1,4 @@
-TRecNet offers plotting software for comparing true and reconstructed values for all your different models, as well as likelihood-based algorithms.
+TRecNet offers plotting software for comparing true and reconstructed values for all your different models, as well as likelihood-based algorithms. All plots are saved in a `plots` directory (which is git-ignored).
 
 Note the terminology here: '(reconstruction) model' refers to a specific method of reconstruction (e.g. KLFitter6, or a specific trained TRecNet model), while 'dataset' refers to a specific set of data (e.g. KLFitter6 with no cuts made to it, or KLFitter6 with a certain cut on the log-likelihood). Furthermore, 'observable' refers to generic quantities (e.g. 'pt'), 'particle' refers to the particle of interest (e.g. 'th'), and 'variable' refers to the combination of a particle and observable (e.g. 'th_pt').
 
@@ -6,7 +6,7 @@ Note the terminology here: '(reconstruction) model' refers to a specific method 
 
 The plot config is the main driving force. This is the config that determines what plots to produce, what configurations to use for those plots, and where to save those plots.
 
-* **"save_loc":** Directory where you want to store plots. If directory doesn't exist, it will be created.
+* **"save_loc":** Directory where you want to store plots (within `plots/` directory). If directory doesn't exist, it will be created.
 * **"config_files_location":** Directory where your plotting config files are stored.
 * **"dataset_config":** Path and name of the dataset config file (within the <config_files_location>).
 * **"<plot_name>":** <plot_name> can be set to any of the plot types listed in [Plot Descriptions](https://github.com/jlchisholm/TRecNet/wiki/Plotting#plot-descriptions) (e.g. `TruthReco`). Add one of these blocks for each plot type.
