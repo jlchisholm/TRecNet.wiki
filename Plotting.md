@@ -29,6 +29,8 @@ The dataset config file establishes everything about the datasets in use, includ
 > * **"nom_input":** Name (including path) of the root file containing the nominal reconstruction results. 
 > * **"sysUP_input":** Name (including path) of the root file containing the up systematics reconstruction results (if needed). 
 > * **"sysDOWN_input":** Name (including path) of the root file containing the down systematics reconstruction results (if needed). 
+> * **"available_variables":** Dictionary of variables that are available in the data files for this model. Add one entry for each particle.
+> > * **<particle_name>:** List of observables.
 > * **"cuts":** List of cuts to make. Each cut will be treated as a separate dataset. Required to have at least one "cut", but this cut can be null.
 > > * **"cut_on":** Exact name of the variable to cut on. Set to `null` for no cut.
 > > * **"max":** Maximum value for the cut. Set to `null` for no max cut.
