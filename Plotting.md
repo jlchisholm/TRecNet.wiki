@@ -48,9 +48,6 @@ Note that the current available particles and observables that can be plotted (s
 
 A `TrainValLoss` plot shows the loss metric for training (solid line) and validation (dashed line) as a function of epochs for any number of TRecNet models. If extra metrics were saved during training, plots of these can also be made using this plot type.
 
-https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/TrainValLoss/mae_Loss.png
-
-
 ![loss](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/TrainValLoss/mae_Loss.png)
 
 
