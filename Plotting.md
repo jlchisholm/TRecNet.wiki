@@ -48,6 +48,13 @@ Note that the current available particles and observables that can be plotted (s
 
 A `TrainValLoss` plot shows the loss metric for training (solid line) and validation (dashed line) as a function of epochs for any number of TRecNet models. If extra metrics were saved during training, plots of these can also be made using this plot type.
 
+https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/TrainValLoss/mae_Loss.png
+
+
+![loss](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/TrainValLoss/mae_Loss.png)
+![mse](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/TrainValLoss/mse_Loss.png)
+
+
 ### TrainValLoss Config
 
 * **"TRecNet_models_to_plot":** List of TRecNet models to make plots for (as named in your dataset config).
@@ -58,6 +65,13 @@ A `TrainValLoss` plot shows the loss metric for training (solid line) and valida
 ## Histogram of True and Reconstructed Values (`TruthReco`)
 
 A `TruthReco` plot is a distribution of the true values (in black) and the reconstructed values (in the dataset color) for a particular variable for a single dataset, with a ratio of the two plotted underneath.
+
+
+
+![TruthReco_KLFcut_th_pt](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/th/TruthReco/KLFitter6(LL>-52)_TruthReco_Hist_th_pt.png)
+![TruthReco_TRN_JPU_th_pt](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/th/TruthReco/TRecNet%2Bttbar%2BJetPretrainUnfrozen(No%20Cuts)_TruthReco_Hist_th_pt.png)
+
+
 
 ### TruthReco Config
 
@@ -73,6 +87,11 @@ A `TruthReco` plot is a distribution of the true values (in black) and the recon
 ## Confusion Matrix (`CM`)
 
 A `CM` plot is a binned matrix with true values on the y-axis and reconstructed values on the x-axis, for a particular variable for a single dataset. It is normalized such that each row sums to 100%, and each bin is labelled with the percentage of events in it (with respect to the row).
+
+
+![CM_KLFcut_th_pt_stats](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/th/CM/KLFitter6(LL>-52)_Confusion_Matrix(stats_binning)_th_pt.png)
+![CM_TRN_JPU_th_pt_stats](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/th/CM/TRecNet%2Bttbar%2BJetPretrainUnfrozen(No%20Cuts)_Confusion_Matrix(stats_binning)_th_pt.png)
+
 
 ### CM Config
 
@@ -95,6 +114,14 @@ A `CM` plot is a binned matrix with true values on the y-axis and reconstructed 
 
 A `Res` plot is a distribution of the resolution or residuals for a particular variable for a number of datasets. Resolution is defined as (reco-truth)/truth, while residuals are defined as reco-truth. Note that resolution is the default, but residuals are used for any variable that crosses zero, so as to avoid division errors (this is specified per observable in `source/plotting/ParticleObservables.py`).
 
+
+
+![Res_th_pt](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/th/Res/Resolution_th_pt.png)
+![Res_th_pt_500](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/th/Res/Resolution_th_pt(p_T%3E500).png)
+
+
+
+
 ### Res Config
 
 * **"reco_models_to_plot":** List of reconstruction models to include (as named in your dataset config).
@@ -108,6 +135,10 @@ A `Res` plot is a distribution of the resolution or residuals for a particular v
 ## Resolution/Residuals vs. Variable (`ResVsVar`)
 
 A `ResVsVar` plot has data points of the standard deviation of the resolution/residual of a particular variable as a function of another observable (for the same particle type). These data points are plotted for as many datasets as desired. Resolution is defined as (reco-truth)/truth, while residuals are defined as reco-truth. Note that resolution is the default, but residuals are used for any variable that crosses zero, so as to avoid division errors (this is specified per observable in `source/plotting/ParticleObservables.py`).
+
+
+![ResVsVar_pt_v_pt_th_stats](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/th/ResVsVar/pt_Resolution_vs_pt_(stats_binning)_th.png)
+![ResVsVar_eta_v_pt_th_stats](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/th/ResVsVar/eta_Residuals_vs_pt_(stats_binning)_th.png)
 
 
 ### ResVsVar Config
@@ -129,6 +160,12 @@ A `ResVsVar` plot has data points of the standard deviation of the resolution/re
 A `Sys` plot is a histogram of the fractional uncertainty band for a particular variable for any number of datasets. In each bin, we calculate the fractional uncertainty for up or down systematics as (number of up or down systematic events - number of nominal reconstructed events) / number of nominal events. Then, in each bin, the maximum fractional uncertainty is determined as the maximum of the two fractional uncertainties for that bin (or zero if both are negative) and the minimum fractional uncertainty is determined as the minimum of the two fractional uncertainties for that bin (or zero if both are positive). The dotted black line at zero represents the nominal reconstruction.
 
 _**NOTE: The `Sys` plots are still under inspection, due to confusing behaviour. Use with caution.**_
+
+
+![Sys_th_pt_stats](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/th/Sys/Systematics_(stats_binning)_th_pt.png)
+![Sys_th_eta_stats](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/th/Sys/Systematics_(stats_binning)_th_eta.png)
+
+### Sys Config
 
 * **"reco_models_to_plot":** List of reconstruction models to include (as named in your dataset config).
 * **"even_stats_binning":** Each row will have approximately the same number of truth events if set to `true`.
