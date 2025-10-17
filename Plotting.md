@@ -10,7 +10,7 @@ The plot config is the main driving force. This is the config that determines wh
 * **"config_files_location":** Directory where your plotting config files are stored.
 * **"dataset_config":** Path and name of the dataset config file (within the <config_files_location>).
 * **"<plot_name>":** <plot_name> can be set to any of the plot types listed in [Plot Descriptions](https://github.com/jlchisholm/TRecNet/wiki/Plotting#plot-descriptions) (e.g. `TruthReco`). Add one of these blocks for each plot type.
-> * **"make_plots":** Whether to make this plot type.
+> * **"make_plots":** This plot type will be made if set to `true`.
 > * **"config":** Path and name of the config file for this plot type (within the <config_files_location>).
 
 # Dataset Config File
@@ -77,7 +77,7 @@ A `CM` plot is a binned matrix with true values on the y-axis and reconstructed 
 ### CM Config
 
 * **"reco_models_to_plot":** List of reconstruction models to make plots for (as named in your dataset config).
-* **"even_stats_binning":** Whether or not to have approximately the same number of events in each row.
+* **"even_stats_binning":** Each row will have approximately the same number of truth events if set to `true`.
 * **"variables":** Dictionary of variables you would like to make plots for. Add one entry for each particle.
 > * **<particle_name>:** Dictionary of observables you would like to make plots for, for this particle. Add one entry for each observable.
 > > * **<observable_name>:** Name of the observable.
@@ -85,10 +85,11 @@ A `CM` plot is a binned matrix with true values on the y-axis and reconstructed 
 > > > > * **"min":** Minimum value.
 > > > > * **"max":** Maximum value.
 > > > > * **"step":** Width of each bin.
-> > > > * **"folded_bins":** Whether to fold in the first and last bins (i.e. any events outside of your bin range are brought into the two outer most bins).
+> > > > * **"folded_bins":** Will fold in the first and last bins if set to `true` (i.e. any events outside of your bin range are brought into the two outer most bins).
 > > > * **"even_stats_bins:"** Used when `even_stats_binning=true`.
 > > > > * **"nbins":** Number of bins to use.
-> > > > * **"folded_bins":** Whether to fold in the first and last bins (i.e. any events outside of your bin range are brought into the two outer most bins).
+> > > > * **"square_bins":** Will make bins square if set to `true` and will make rectangular bins that match the binning if set to `False`.
+> > > > * **"folded_bins":** Will fold in the first and last bins if set to `true` (i.e. any events outside of your bin range are brought into the two outer most bins).
 
 ## Resolution/Residual Histogram (`Res`)
 
@@ -100,7 +101,7 @@ A `Res` plot is a distribution of the resolution or residuals for a particular v
 * **"variables":** Dictionary of variables you would like to make plots for. Add one entry for each particle.
 > * **<particle_name>:** Dictionary of observables you would like to make plots for, for this particle. Add one entry for each observable.
 > > * **<observable_name>:** Name of the observable.
-> > > * **"include_moments":** Whether or not to include the mean and standard deviation in the legend.
+> > > * **"include_moments":** Will include the mean and standard deviation in the legend if set to `true`.
 > > > * **"nbins":** Number of bins to use.
 > > > * **"pt_cuts":** List of pt cuts to make (i.e. one plot will be made with each pt cut). You must include at least one "cut". Cuts can either be null (`{}`), make a minimum pt cut (`{"pt_low":<min_pt>}`), make a maximum pt cut (`{"pt_high":<max_pt>}`), or cut to be within a range (`{"pt_low":<min_pt>,"pt_high":<max_pt>}`).
 
@@ -112,14 +113,14 @@ A `ResVsVar` plot has data points of the standard deviation of the resolution/re
 ### ResVsVar Config
 
 * **"reco_models_to_plot":** List of reconstruction models to include (as named in your dataset config).
-* **"even_stats_binning":** Whether or not to have approximately the same number of events in each bin.
+* **"even_stats_binning":** Each bin will have approximately the same number of truth events if set to `true`.
 * **"variables":** Dictionary of variables you would like to make plots for. Add one entry for each particle.
 > * **<particle_name>:** Dictionary of plots you'd like to make, for this particle. Add one entry for each plot.
 > > * **"y_obs":** Name of the observable for which the resolution or residual will be calculated.
 > > * **"x_obs":** Name of the observable for which the resolution or residual will be a function of.
 > > * **"custom_bins":** Specifications for x-axis bins, in the following format: `[<min>,<max>,<bin_width>]`. Used when `even_stats_binning=false`.
 > > * **"n_even_stats_bins":** Number of x-axis bins to use. Used when `even_stats_binning=true`.
-> > * **"folded_bins":** Whether to fold in the first and last bins (i.e. any events outside of your bin range are brought into the two outer most bins)
+> > * **"folded_bins":** Will fold in the first and last bins if set to `true` (i.e. any events outside of your bin range are brought into the two outer most bins).
 
 
 
@@ -130,7 +131,7 @@ A `Sys` plot is a histogram of the fractional uncertainty band for a particular 
 _**NOTE: The `Sys` plots are still under inspection, due to confusing behaviour. Use with caution.**_
 
 * **"reco_models_to_plot":** List of reconstruction models to include (as named in your dataset config).
-* **"even_stats_binning":** Whether or not to have approximately the same number of events in each bin.
+* **"even_stats_binning":** Each row will have approximately the same number of truth events if set to `true`.
 * **"variables":** Dictionary of variables you would like to make plots for. Add one entry for each particle.
 > * **<particle_name>:** Dictionary of observables you would like to make plots for, for this particle. Add one entry for each observable.
 > > * **<observable_name>:** Name of the observable.
@@ -138,7 +139,7 @@ _**NOTE: The `Sys` plots are still under inspection, due to confusing behaviour.
 > > > > * **"min":** Minimum value.
 > > > > * **"max":** Maximum value.
 > > > > * **"step":** Width of each bin.
-> > > > * **"folded_bins":** Whether to fold in the first and last bins (i.e. any events outside of your bin range are brought into the two outer most bins)
+> > > > * **"folded_bins":** Will fold in the first and last bins if set to `true` (i.e. any events outside of your bin range are brought into the two outer most bins).
 > > > * **"even_stats_bins:"** Used when `even_stats_binning=true`.
 > > > > * **"nbins":** Number of bins to use.
-> > > > * **"folded_bins":** Whether to fold in the first and last bins (i.e. any events outside of your bin range are brought into the two outer most bins)
+> > > > * **"folded_bins":** Will fold in the first and last bins if set to `true` (i.e. any events outside of your bin range are brought into the two outer most bins).
