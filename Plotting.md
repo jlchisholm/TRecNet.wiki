@@ -52,7 +52,6 @@ https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/TrainValLoss
 
 
 ![loss](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/TrainValLoss/mae_Loss.png)
-![mse](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/TrainValLoss/mse_Loss.png)
 
 
 ### TrainValLoss Config
@@ -68,7 +67,6 @@ A `TruthReco` plot is a distribution of the true values (in black) and the recon
 
 
 
-![TruthReco_KLFcut_th_pt](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/th/TruthReco/KLFitter6(LL>-52)_TruthReco_Hist_th_pt.png)
 ![TruthReco_TRN_JPU_th_pt](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/th/TruthReco/TRecNet%2Bttbar%2BJetPretrainUnfrozen(No%20Cuts)_TruthReco_Hist_th_pt.png)
 
 
@@ -89,7 +87,6 @@ A `TruthReco` plot is a distribution of the true values (in black) and the recon
 A `CM` plot is a binned matrix with true values on the y-axis and reconstructed values on the x-axis, for a particular variable for a single dataset. It is normalized such that each row sums to 100%, and each bin is labelled with the percentage of events in it (with respect to the row).
 
 
-![CM_KLFcut_th_pt_stats](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/th/CM/KLFitter6(LL>-52)_Confusion_Matrix(stats_binning)_th_pt.png)
 ![CM_TRN_JPU_th_pt_stats](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/th/CM/TRecNet%2Bttbar%2BJetPretrainUnfrozen(No%20Cuts)_Confusion_Matrix(stats_binning)_th_pt.png)
 
 
@@ -117,7 +114,6 @@ A `Res` plot is a distribution of the resolution or residuals for a particular v
 
 
 ![Res_th_pt](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/th/Res/Resolution_th_pt.png)
-![Res_th_pt_500](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/th/Res/Resolution_th_pt(p_T%3E500).png)
 
 
 
@@ -138,7 +134,6 @@ A `ResVsVar` plot has data points of the standard deviation of the resolution/re
 
 
 ![ResVsVar_pt_v_pt_th_stats](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/th/ResVsVar/pt_Resolution_vs_pt_(stats_binning)_th.png)
-![ResVsVar_eta_v_pt_th_stats](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/th/ResVsVar/eta_Residuals_vs_pt_(stats_binning)_th.png)
 
 
 ### ResVsVar Config
@@ -163,7 +158,6 @@ _**NOTE: The `Sys` plots are still under inspection, due to confusing behaviour.
 
 
 ![Sys_th_pt_stats](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/th/Sys/Systematics_(stats_binning)_th_pt.png)
-![Sys_th_eta_stats](https://github.com/jlchisholm/TRecNet/blob/main/plots/example_plots/th/Sys/Systematics_(stats_binning)_th_eta.png)
 
 ### Sys Config
 
